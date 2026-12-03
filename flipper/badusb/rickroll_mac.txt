@@ -9,7 +9,7 @@ STRING terminal
 DELAY 400
 ENTER
 DELAY 1500
-STRING osascript -e 'set volume without output muted' -e 'set volume output volume 100'; open 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'; exit
+STRING open 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'; exit
 ENTER
 DELAY 800
 REM Close the Terminal window so it doesn't give the game away

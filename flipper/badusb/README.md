@@ -1,6 +1,6 @@
 # Flipper Zero BadUSB: Rickroll
 
-Two scripts that turn the volume all the way up, open Rick Astley in the default browser and go fullscreen.
+Two scripts that open Rick Astley in the default browser and go fullscreen. (The Windows one also maxes the volume; the Mac one leaves volume alone.)
 
 | File | Target |
 |---|---|
