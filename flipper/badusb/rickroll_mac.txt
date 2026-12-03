@@ -1,0 +1,20 @@
+ID 05ac:021e Apple:Keyboard
+REM Rickroll for macOS (Flipper Zero BadUSB)
+REM Only run this on your own computer or with the owner's OK.
+REM The ID line poses as an Apple keyboard so the Keyboard Setup Assistant doesn't pop up.
+DELAY 1500
+GUI SPACE
+DELAY 600
+STRING terminal
+DELAY 400
+ENTER
+DELAY 1500
+STRING open 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'; exit
+ENTER
+DELAY 800
+REM Close the Terminal window so it doesn't give the game away
+GUI w
+REM Give the browser time to open and load the page
+DELAY 5000
+REM YouTube shortcut: f = fullscreen
+STRING f
