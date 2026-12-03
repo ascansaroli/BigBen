@@ -1,0 +1,12 @@
+App(
+    appid="weather_dashboard",
+    name="Weather Dashboard",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="weather_dashboard_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="Passive 433/315 MHz weather-sensor dashboard. Receive-only.",
+    fap_author="BigBen",
+    fap_version="1.0",
+)
