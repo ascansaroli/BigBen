@@ -1,0 +1,12 @@
+REM Rickroll for Windows (Flipper Zero BadUSB)
+REM Only run this on your own computer or with the owner's OK.
+REM Turns the volume all the way up, opens the video, goes fullscreen.
+DELAY 1500
+GUI r
+DELAY 600
+STRING powershell -w h -c "$w=New-Object -com wscript.shell;1..50|%{$w.SendKeys([char]175)};Start-Process 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'"
+ENTER
+REM Give the browser time to open and load the page
+DELAY 5000
+REM YouTube shortcut: f = fullscreen
+STRING f
